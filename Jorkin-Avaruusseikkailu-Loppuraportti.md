@@ -3,7 +3,7 @@
 * Juha-Pekka Tiirikainen
  
 # Esittely
-Projektin tarkoituksena oli saada aikaan peli, jonka tarkoituksena on kerätä pisteitä tappamalla vihuja sekä pysymällä hengissä. Projekti tuotettiin käyttäen hyväksi Unity3D:tä sekä .  Saimme aikaan erittäin yksinkertaisen pelin, joka toimii mutta johon olisi pitänyt kuluttaa enemmän aikaa, jota ei tällä kertaa vain löytynyt. 
+Projektin tarkoituksena oli saada aikaan peli, jonka tarkoituksena on kerätä pisteitä tappamalla vihuja sekä pysymällä hengissä. Projekti tuotettiin käyttäen hyväksi Unity3D:tä sekä .  Saimme aikaan erittäin yksinkertaisen pelin, joka toimii mutta johon olisi voinut kuluttaa enemmän aikaa, jota ei tällä kertaa vain löytynyt. 
 
 # Tavoitteet
 Projektin tavoitteena oli saada aikaan yksinkertainen peli Unity3D:llä. Tarkoituksena on käyttää Unity3D:tä sekä tarvittaessa muita ohjelmia, mutta pääasiassa unity3D:tä. Pyrimme myös kasvattamaan tietojamme unity3D:stä projektin edetessä/tarvittaessa.
