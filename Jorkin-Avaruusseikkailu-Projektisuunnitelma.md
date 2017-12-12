@@ -1,9 +1,6 @@
 # Mobile Project kurssi
 Jaakko Pöyhönen
 Juha-Pekka Tiirikainen
- 
-# Sisällys
-Sisällysluettelon hakusanoja ei löytynyt.
 
 # Esittely
 Projektin tarkoituksena oli saada aikaan peli, jonka tarkoituksena on . Projekti tuotettiin käyttäen hyväksi Unity3D:tä sekä .
