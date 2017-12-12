@@ -1,33 +1,27 @@
-Mobile Project kurssi
+# Mobile Project kurssi
 Jaakko Pöyhönen
 Juha-Pekka Tiirikainen
  
-Esittely
+# Esittely
 Projektin tarkoituksena oli saada aikaan peli, jonka tarkoituksena on . Projekti tuotettiin käyttäen hyväksi Unity3D:tä sekä .  Saimme aikaan erittäin yksinkertaisen pelin, joka toimii mutta johon olisi pitänyt kuluttaa enemmän aikaa, jota ei tällä kertaa vain löytynyt. 
 
-Tavoitteet
+# Tavoitteet
 Projektin tavoitteena oli saada aikaan yksinkertainen peli Unity3D:llä. Tarkoituksena on käyttää Unity3D:tä sekä tarvittaessa muita ohjelmia, mutta pääasiassa unity3D:tä. Pyrimme myös kasvattamaan tietojamme unity3D:stä projektin edetessä/tarvittaessa.
 
-Use cases
+# Use cases
 Pelin perimmäinen tarkoitus on pelaamalla kerätä pisteitä.
 1.	Pelaaja avaa sovelluksen.
 2.	Käyttäjä aloittaa pelin ja pelaa sitä, kunnes kuolee.
 3.	Pelaa uudestaan.
 Emme saaneet ajan puutteen takia muuta kuin ensimmäisen suunnittelemamme use casen tehtyä, mutta se oli projektin päätarkoitus/minimivaatimus projektissa.
 
-Usage Workflow
+# Usage Workflow
 Pelissä ei ole tarkoituksena muuta kuin pelata peliä ja murskata muiden tulokset ja asettaa omat huippupisteet muiden rikottaviksi. Sovellus avataan ja aletaan pelaamaan. Vertailu jäi vielä kuitekin ajan puutteen takia uupumaan.
-	
 
-
-
-
-
-
-Tietokanta 
+# Tietokanta 
 Emme ehtineet saamaan aikaan tietokantaa sovellukseen. 
 
-Työmäärä
+# Työmäärä
 Projektiin kulutettiin noin 40 tuntia yhteensä. 
 Aikataulusuunnitelma
 Viikko 47: suunnittelu 
