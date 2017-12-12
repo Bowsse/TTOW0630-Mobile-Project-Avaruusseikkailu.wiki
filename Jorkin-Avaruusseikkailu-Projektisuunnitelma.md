@@ -23,7 +23,7 @@ Toinen suunnittelemamme tarkoitus on tulosten vertailu.
 Pelissä ei ole tarkoituksena kuin murskata muiden tulokset ja asettaa omat huippupisteet muiden rikottaviksi. Sovellus avataan ja aletaan pelaamaan.
 
 # Tietokanta 
- 
+ Tietokanta tullee olemaan yksinkertainen. Pelaaja-taululla in Id- ja nimimerkkimuuttujat ja pisteet-taululla on ID- ja määrämuuttujat.
 
 # Työmäärä
 Projektin työmäärä jäänee aika vähäiseksi ajan puutteen takia, molemmilla on muita projekteja samaan aikaan. Luultavasti käy niin että keskitytään muihin tärkeämpiin projekteihin ja tehdään tätä projektia, kun ehtii/jaksaa. 
