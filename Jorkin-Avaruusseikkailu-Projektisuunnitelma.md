@@ -23,7 +23,7 @@ Toinen suunnittelemamme tarkoitus on tulosten vertailu.
 Pelissä ei ole tarkoituksena kuin murskata muiden tulokset ja asettaa omat huippupisteet muiden rikottaviksi. Sovellus avataan ja aletaan pelaamaan.
 
 # Mock up
-[](https://www.lucidchart.com/publicSegments/view/d0429df4-57b7-4388-a1f9-920669ed2426/image.png)
+![jaa](https://www.lucidchart.com/publicSegments/view/d0429df4-57b7-4388-a1f9-920669ed2426/image.png)
 
 # Tietokanta 
  Tietokanta tullee olemaan yksinkertainen. Pelaaja-taululla in Id- ja nimimerkkimuuttujat ja pisteet-taululla on ID- ja määrämuuttujat.
