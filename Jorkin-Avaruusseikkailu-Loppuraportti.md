@@ -23,11 +23,13 @@ Emme ehtineet saamaan aikaan tietokantaa sovellukseen.
 
 # Työmäärä
 Projektiin kulutettiin noin 40 tuntia yhteensä. 
-Aikataulusuunnitelma
-Viikko 47: suunnittelu 
-Viikko 48: suunnittelu ja työvälineiden valinta
-Viikko 49: koodaaminen ja dokumentaatio
-Viikko 50-51: koodaaminen ja dokumentaatio
+
+# Aikataulusuunnitelma
+* Viikko 47: suunnittelu 
+* Viikko 48: suunnittelu ja työvälineiden valinta
+* Viikko 49: koodaaminen ja dokumentaatio
+* Viikko 50-51: koodaaminen ja dokumentaatio
+
 Aikataulusuunnitelma piti alun perin olla helposti mukana pysyttävä, mutta muut projektit ja henkilökohtaiset tarpeet söivät todella paljon projektin aikataulusta. Emme saaneet kovin paljoa aikaan, mutta emme löytäneet tarvittavaa aikaa paljoa enempää. 
 
 # Itsearviot
