@@ -31,5 +31,5 @@ Viikko 50-51: koodaaminen ja dokumentaatio
 Aikataulusuunnitelma piti alun perin olla helposti mukana pysyttävä, mutta muut projektit ja henkilökohtaiset tarpeet söivät todella paljon projektin aikataulusta. Emme saaneet kovin paljoa aikaan, mutta emme löytäneet tarvittavaa aikaa paljoa enempää. 
 
 # Itsearviot
-()[Juha-Pekka Tiirikainen]
+[Juha-Pekka Tiirikainen]()
 
