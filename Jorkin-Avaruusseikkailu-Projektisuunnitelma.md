@@ -1,6 +1,6 @@
-# Mobile Project kurssi
-Jaakko Pöyhönen
-Juha-Pekka Tiirikainen
+## projektiryhmä
+* Jaakko Pöyhönen
+* Juha-Pekka Tiirikainen
 
 # Esittely
 Projektin tarkoituksena oli saada aikaan peli, jonka tarkoituksena on tappaa örkkejä ja kerätä näin pisteitä. Projekti tuotettiin käyttäen hyväksi Unity3D:tä sekä kuvissa painttia.
