@@ -27,11 +27,12 @@ Pelissä ei ole tarkoituksena kuin murskata muiden tulokset ja asettaa omat huip
 
 # Työmäärä
 Projektin työmäärä jäänee aika vähäiseksi ajan puutteen takia, molemmilla on muita projekteja samaan aikaan. Luultavasti käy niin että keskitytään muihin tärkeämpiin projekteihin ja tehdään tätä projektia, kun ehtii/jaksaa. 
-Aikataulusuunnitelma
-Viikko 47: suunnittelu 
-Viikko 48: suunnittelu ja työvälineiden valinta
-Viikko 49: koodaaminen ja dokumentaatio
-Viikko 50-51: koodaaminen ja dokumentaatio
+
+# Aikataulusuunnitelma
+* Viikko 47: suunnittelu 
+* Viikko 48: suunnittelu ja työvälineiden valinta
+* Viikko 49: koodaaminen ja dokumentaatio
+* Viikko 50-51: koodaaminen ja dokumentaatio
 
 
 
