@@ -3,7 +3,7 @@
 * Juha-Pekka Tiirikainen
 
 # Esittely
-Projektin tarkoituksena on saada aikaan peli, jonka tarkoituksena on kerätä näin pisteitä tappamalla örkkejä ja pysyä hengissä. Projekti tuotettiin käyttäen hyväksi Unity3D:tä sekä kuvissa painttia.
+Projektin tarkoituksena on saada aikaan peli, jonka tarkoituksena on kerätä pisteitä tappamalla örkkejä ja pysyä hengissä. Projekti tuotettaan käyttäen hyväksi Unity3D:tä sekä kuvissa painttia.
 
 # Tavoitteet
 Projektin tavoitteena oli saada aikaan yksinkertainen peli Unity3D:llä. Tarkoituksena on käyttää Unity3D:tä sekä tarvittaessa muita ohjelmia, mutta pääasiassa unityä. Pyrimme myös kasvattamaan tietojamme unitystä projektin edetessä/tarvittaessa.
