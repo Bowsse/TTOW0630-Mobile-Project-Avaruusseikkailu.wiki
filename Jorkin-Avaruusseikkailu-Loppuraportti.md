@@ -1,4 +1,4 @@
-## Mobile Project kurssi
+## projektiryhmä
 * Jaakko Pöyhönen
 * Juha-Pekka Tiirikainen
  
