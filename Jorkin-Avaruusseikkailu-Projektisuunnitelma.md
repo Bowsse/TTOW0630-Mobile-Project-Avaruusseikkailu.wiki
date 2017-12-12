@@ -22,6 +22,9 @@ Toinen suunnittelemamme tarkoitus on tulosten vertailu.
 # Usage Workflow
 Pelissä ei ole tarkoituksena kuin murskata muiden tulokset ja asettaa omat huippupisteet muiden rikottaviksi. Sovellus avataan ja aletaan pelaamaan.
 
+# Mock up
+[](https://www.lucidchart.com/publicSegments/view/53f5d8ae-f11d-4900-8aed-ab8448069e23/image.jpeg)
+
 # Tietokanta 
  Tietokanta tullee olemaan yksinkertainen. Pelaaja-taululla in Id- ja nimimerkkimuuttujat ja pisteet-taululla on ID- ja määrämuuttujat.
 
