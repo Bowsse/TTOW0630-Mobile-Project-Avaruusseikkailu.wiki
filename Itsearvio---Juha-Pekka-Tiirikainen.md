@@ -1,3 +1,3 @@
 # Itsearvio - Juha-Pekka Tiirikainen
 
-Arviosin, että saan hyvällä tuurilla projektista arvosanaksi 2. Muut projektit (minulla oli kolme projektia yhtä aikaa käynnissä ja priorisoin tämän vähemmälle) ja koulunkäynti sekä henkilökohtaiset menot söivät todella paljon aikaa tältä projektilta. Toki olisin voinut vielä pikkuisen olla enemmän aktiivinen projektin suuntaan mutta viestintä projektiryhmässä oli hiekkoa.
+Arvioisin, että saan hyvällä tuurilla projektista arvosanaksi 2. Muut projektit (minulla oli kolme projektia yhtä aikaa käynnissä ja priorisoin tämän vähemmälle) ja koulunkäynti sekä henkilökohtaiset menot söivät todella paljon aikaa tältä projektilta. Toki olisin voinut vielä pikkuisen olla enemmän aktiivinen projektin suuntaan mutta viestintä projektiryhmässä oli hiekkoa ja saattoi mennä päiviä ennen kuin saimme keskusteltua jostakin toteuttamisesta.
